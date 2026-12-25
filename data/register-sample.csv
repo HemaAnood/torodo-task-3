@@ -1,0 +1,43 @@
+row_no,entered_at,entered_by,venue,date,time,court,customer,phone,amount,paid,notes
+901,2026-12-01 10:05:12,vn.desk1,VN,19/12/2026,6-7 pm,Box 1,Rohit,98260 11001,1600,Y,
+902,2026-12-01 11:20:40,vn.desk1,VN,19/12/26,18:00-20:00,Box 2,Aditi (office team),+91 98260 11002,3200,adv 500,
+903,2026-12-02 09:14:03,vn.desk2,VN,19-12-2026,8pm-9pm,B2,Kunal,9826011003,1600,N,
+904,2026-12-02 12:30:00,vn.desk2,VN,19/12/2026,7-8 pm,box1,Sameer,9826011004,1600,N,
+905,2026-12-03 18:45:10,vn.desk1,Vijay Nagar,19/12/2026,11pm-12am,Box 1,Yash (night group),98260 11005,1200,paid,
+906,2026-12-03 18:47:55,vn.desk1,VN,17/12/2026,11pm-12am,Box 1,Yash (night group),98260 11005,1200,N,
+907,2026-12-04 10:00:00,vn.desk2,VN,19/12/2026,6-7 pm,Box 1,Rohit,+91-98260-11001,1600,N,repeat entry?
+908,2026-12-10 11:00:00,vn.desk1,VN,20/12/2026,10-11 am,Box 1,Tanvi,9826011008,1000,N,
+909,2026-12-09 18:30:00,owner,VN,20/12/2026,10:00-11:00,Box 1,Parth,9826011009,1000,Y,owner took this on phone
+910,2026-12-04 16:10:00,rau.desk,RAU,19 Dec,6pm-7pm,Football,Farhan,9826011010,"Rs 1,800",paid,
+911,2026-12-04 16:40:00,rau.desk,Rau,Dec 20,7 to 9 PM,Cricket,Mohit (office XI),98260-11011,"Rs 3,200",advance 1000,
+912,2026-12-05 08:05:00,rau.desk,RAU,21-Dec-26,9pm-10pm,FB,Om,9826011012,Rs.1600,pending,
+913,2026-12-05 08:07:00,rau.desk,RAU,21 Dec,10pm-11pm,Cricket,Om,9826011012,Rs.1400,pending,
+914,2026-12-05 09:00:00,rau.desk,RAU,19 Dec,6pm-7pm,Badminton,Neha,9826011014,,,
+915,2026-12-05 09:30:00,rau.desk,RAU,31 Nov,6-7 pm,Cricket,Gaurav,9826011015,"Rs 1,400",,
+916,2026-12-05 10:00:00,rau.desk,RAU,23 Dec,6:30-7:30 pm,Cricket,Divya,9826011016,"Rs 1,400",,
+917,2026-12-06 19:00:00,pl.desk,PL,2026-12-19,18-19,Rooftop,Ishaan,+919826011017,1800/-,PAID (UPI),
+918,2026-12-06 19:05:00,pl.desk,PL,2026-12-21,18-19,,Zoya,98260 11018,1600/-,no,
+919,2026-12-06 19:10:00,pl.desk,PL,19-12-26,19-20,Terrace,Varun,,1800/-,no,will send number
+920,2026-12-07 07:30:00,pl.desk,Palasia,2026-12-20,7-8,,Morning group (Sai),9826011020,1100/-,no,
+921,2026-12-07 08:00:00,vn.desk1,VN,12/12/2026,6-7 pm,Box 2,Harsh,9826011021,1600,Y,
+922,2026-12-07 08:10:00,vn.desk1,VN,19/12/2026,9-10 pm,Box 2,Kabir,9826011022,1600,N,CXL - called on 8th
+923,2026-12-08 12:00:00,vn.desk2,VN,22/12/2026,6-7 pm,Box 2,Kabir,9826011022,1400,N,shifted from 19th
+924,2026-12-08 13:00:00,vn.desk1,VN,16/12/2026,6-8 am,Box 2,Little Champs Academy,9826011024,2800,Y,every Wed & Fri till 25/12/2026
+925,2026-12-08 13:30:00,rau.desk,RAU,12 Dec,7am-8am,Football,Rau Juniors FC,9826011025,,paid,"EVERY SAT,SUN TILL 27 Dec"
+926,2026-12-08 14:00:00,pl.desk,PL,2026-12-14,20-21,Rooftop,Rooftop 5s league,+919826011026,,,weekly Mon/Wed till 23 Dec
+927,2026-12-09 09:00:00,vn.desk2,VN,19 Dec,6-7 pm,,Lakshya,9826011027,1600,N,
+928,2026-12-09 09:20:00,vn.desk2,VN,25/12/2026,11-12 am,Box 1,Nitin,9826011028,1000,N,
+929,2026-12-09 09:25:00,vn.desk2,VN,26/12/2026,11-12 pm,Box 1,Simran,9826011029,1000,N,
+930,2026-12-09 10:00:00,rau.desk,RAU,Jan 2,6 pm,Football,Pranav,9826011030,"Rs 1,800",pending,
+931,2026-12-09 10:30:00,vn.desk1,VN,27/12/2026,5-6 pm,Box 1,Deepak,98260 1103,1600,N,
+932,2026-12-09 11:00:00,vn.desk1,VN,12/19/2026,6-7 pm,Box 2,Juhi,9826011032,1600,N,
+933,2026-12-09 11:30:00,owner,Bhawarkua,19/12/2026,6-7 pm,Box 1,Salman,9826011033,1600,N,new venue?
+934,2026-12-09 12:00:00,vn.desk1,VN,28/12/2026,5-9 pm,Box 2,Corporate cup (Vivek),9826011034,5600,N,
+935,2026-12-11 17:00:00,vn.desk2,VN,20/12/2026,10-11 am,box 1,Parth,+91 98260 11009,1000,N,
+936,2026-12-08 10:00:00,rau.desk,RAU,20 Dec,7am-8am,FB,Tejas,9826011036,"Rs 1,100",paid,
+937,2026-12-10 10:00:00,vn.desk1,VN,28/12/2026,6-7 pm,Box 1,Rekha,9826011037,1400,adv 2000,
+938,2026-12-10 10:30:00,rau.desk,RAU,25 Dec,6pm-7pm,Football,Ayesha,9826011038,"Rs 1,800",paid,Christmas match
+939,2026-12-10 11:00:00,rau.desk,RAU,1 Jan,7pm-8pm,Cricket,Nikhil,9826011039,"Rs 1,600",pending,
+940,2026-12-10 11:30:00,rau.desk,RAU,15 Feb,7pm-8pm,Cricket,Nikhil,9826011039,"Rs 1,600",pending,
+941,2026-12-10 12:00:00,vn.desk2,VN,31/11/2026,6-7 pm,Box 2,Uday,9826011041,1600,N,Cancelled by customer
+942,2026-12-10 12:30:00,vn.desk2,VN,24/12/2026,6-7 pm,Box 1,Hemant,9826011042,1400,N,every Thu till 31 Dec and
